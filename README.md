@@ -19,7 +19,7 @@ Designed by [Sinaida Krivchenko](https://sinaida.eu), a new media artist working
 with interactive projections, TouchDesigner, generative AI and AI agents.
 
 - Website: [sinaida.eu](https://sinaida.eu)
-- Instagram: [@sin.ai.da](https://www.instagram.com/sin.ai.da/)
+- Instagram: [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ## What is Seedance?
 
